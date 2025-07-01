@@ -21,5 +21,6 @@ public class TC_DWS_001_Test extends BaseClass {
 		hp.getBooksLink().click();
 		Assert.assertEquals(driver.getTitle(),"Demo Web Shop. Books","Books page is not displayed");
 		test.log(Status.PASS,"Books page is displayed");
+		System.out.println("Modified");
 	}
 }
